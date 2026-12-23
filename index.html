@@ -81,6 +81,7 @@ body {
   display: grid; gap: 10px; align-content: start; padding: 14px; min-width: 0;
   border: 1px solid var(--line); border-radius: 14px; text-decoration: none; color: inherit;
 }
+.tile.wide { grid-column: 1 / -1; grid-template-columns: auto 1fr; align-items: center; gap: 12px; }
 .tile .ic { width: 34px; height: 34px; border-radius: 10px; display: grid; place-items: center; color: var(--accent); background: var(--chip); }
 .tile .ic svg { width: 18px; height: 18px; }
 .tile .t { display: block; font-weight: 700; font-size: 15px; }
@@ -139,6 +140,10 @@ body {
     <section>
       <p class="label">Guide</p>
       <div class="guide">
+        <a class="tile wide" href="https://blog.naver.com/dlabnamcheon/224475369023" target="_blank" rel="noopener">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6c-2-1.6-5-2-9-2v14c4 0 7 .4 9 2 2-1.600 5-2 9-2V4c-4 0-7 .4-9 2ZM12 6v14"/></svg></span>
+          <span><span class="t">커리큘럼</span><span class="s">7세부터 고등까지 · 코딩·AI 네 트랙</span></span>
+        </a>
         <a class="tile" href="https://blog.naver.com/dlabnamcheon/224256016292" target="_blank" rel="noopener">
           <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M8 14h2M14 14h2M8 18h2"/></svg></span>
           <span><span class="t">시간표</span><span class="s">반별 시간 · 학사일정</span></span>
